@@ -35,3 +35,4 @@ from .seed_generator import SeedGenerator
 from .image_split import ImageSplit
 from .crop_by_mask import ImageCropByMask
 from .create_image_list import CreateImageList
+from .random_pick_from_array import RandomPickFromArray

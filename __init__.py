@@ -35,7 +35,8 @@ from .nodes import (
     SeedGenerator,
     ImageSplit,
     ImageCropByMask,
-    CreateImageList
+    CreateImageList,
+    RandomPickFromArray
 )
 
 WEB_DIRECTORY = "./web"
@@ -81,6 +82,7 @@ NODE_CLASS_MAPPINGS = {
     f"ImageSplit{SUFFIX}": ImageSplit,
     f"ImageCropByMask{SUFFIX}": ImageCropByMask,
     f"CreateImageList{SUFFIX}": CreateImageList,
+    f"RandomPickFromArray{SUFFIX}": RandomPickFromArray,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
@@ -121,6 +123,7 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     f"ImageSplit{SUFFIX}": PREFIX + "Image Split",
     f"ImageCropByMask{SUFFIX}": PREFIX + "Image Crop By Mask",
     f"CreateImageList{SUFFIX}": PREFIX + "Create Image List",
+    f"RandomPickFromArray{SUFFIX}": PREFIX + "Random Pick From Array",
 }
 
 
